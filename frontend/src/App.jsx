@@ -1,9 +1,14 @@
+import Navbar from "./components/Navbar.jsx";
 export default function App() {
   return (
-    <main className="page">
-      <section className="hero">
-        <div className="hero__content">
-          <span className="badge">Vehicle rentals made simple</span>
+    <>
+      <Navbar />
+
+      <main className="page">
+        <section className="hero">
+          <div className="hero__content">
+            
+            <span className="badge">Vehicle rentals made simple</span>
 
           <h1>
             Find your ride,
@@ -53,5 +58,6 @@ export default function App() {
         </div>
       </section>
     </main>
+  </>
   );
 }

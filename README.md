@@ -11,10 +11,11 @@ Independent bike, scooty, and self-drive car rental shops (5–50 vehicles) in t
 - **Missed Fleet Maintenance:** Delayed servicing, expired PUC/insurance, and unlinked post-trip traffic challans.
 
 ## Solution & Core Features
-1. **Tamper-Proof Digital Handover Slip:** Captures 4-side vehicle photos, odometer reading, fuel level, and SHA-256 timestamped proof via a shareable customer link.
-2. **Return & Deposit Settlement Ledger:** Computes late hours, extra kilometers, and itemized deductions for instant, transparent deposit settlement.
-3. **Role-Based Access Control:** Authenticated shop owner/staff dashboards paired with zero-login token-verified customer inspection & receipt pages.
-4. **Fleet Health & Challan Radar:** Tracks per-vehicle servicing intervals, PUC, insurance expiry alerts, and traffic challan records.
+1. **Multi-Shop Marketplace & Live Availability:** Local rental shops register their store and update vehicles and pricing live for customers to browse.
+2. **Tamper-Proof Digital Handover Slip:** Captures 4-side vehicle photos, odometer reading, fuel level, and SHA-256 timestamped proof via a shareable customer link.
+3. **Return & Deposit Settlement Ledger:** Computes late hours, extra kilometers, and itemized deductions for instant, transparent deposit settlement.
+4. **Role-Based Access Control:** Authenticated shop owner dashboards paired with customer booking and inspection views.
+5. **Fleet Health & Challan Radar:** Tracks per-vehicle servicing intervals, PUC, insurance expiry alerts, and traffic challan records.
 
 ## AI Feature (Gemini Vision)
 Uses the **Google Gemini Multimodal Vision API** to compare pickup and return photos of the same vehicle panel, separate new scratches/broken parts from pre-existing marks, and estimate fair local workshop repair costs.
@@ -22,7 +23,7 @@ Uses the **Google Gemini Multimodal Vision API** to compare pickup and return ph
 ---
 
 ## Tech Stack
-- **Frontend:** Next.js (App Router), React, Tailwind CSS
+- **Frontend:** React (Vite), Tailwind CSS, React Router
 - **Backend:** Node.js, Express.js, Zod validation
 - **Database & Storage:** Supabase (PostgreSQL + Storage Bucket), Prisma ORM
 - **Authentication:** bcrypt + JWT (plus token-verified public customer links)
@@ -32,14 +33,14 @@ Uses the **Google Gemini Multimodal Vision API** to compare pickup and return ph
 ---
 
 ## Repository Structure
-- `/frontend` — Next.js + Tailwind CSS application (UI, routing, handover & settlement screens)
+- `/frontend` — React (Vite) + Tailwind CSS application (UI, routing, handover & settlement screens)
 - `/backend` — Express.js REST API, Prisma ORM schema, auth & Gemini Vision integration
 
 ---
 
 ## 10-Week Development Roadmap
 - **Week 1:** Environment setup, 200-word Project Brief & GitHub repository initialization
-- **Week 2:** Figma wireframes & Next.js frontend skeleton
+- **Week 2:** Figma wireframes & React (Vite) + Tailwind CSS frontend skeleton
 - **Week 3:** Reusable UI component library, responsive design & Dark/Light mode
 - **Week 4:** Express REST API (6+ endpoints) & Postman/Thunder Client collection
 - **Week 5:** Supabase PostgreSQL + Prisma database migration & schema diagram
@@ -52,4 +53,4 @@ Uses the **Google Gemini Multimodal Vision API** to compare pickup and return ph
 ---
 
 ## Setup — coming soon
-Local environment setup instructions, `.env.example` templates, and start scripts will be added as frontend and backend modules are scaffolded from Week 2 onwards.
+Local environment setup instructions, `.env.example` templates, and start scripts will be added as frontend and backend modules are scaffolded.

@@ -1,0 +1,56 @@
+export default function Footer() {
+  return (
+    <footer className="mt-16 border-t border-slate-200 bg-slate-900 text-slate-300">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-10 md:grid-cols-3 md:px-8">
+        <div>
+          <h2 className="text-xl font-bold text-white">Rentzy</h2>
+          <p className="mt-2 text-sm text-slate-400">
+            Digital vehicle handovers, fair deposit settlements, and verified
+            local rental shops.
+          </p>
+        </div>
+
+        <div>
+          <h3 className="text-sm font-semibold uppercase tracking-wide text-white">
+            Quick Links
+          </h3>
+          <div className="mt-3 flex flex-col gap-2 text-sm">
+            <a href="/" className="hover:text-white">
+              Home
+            </a>
+            <a href="/dashboard" className="hover:text-white">
+              Shop Dashboard
+            </a>
+            <a href="/about" className="hover:text-white">
+              About
+            </a>
+            <a href="/login" className="hover:text-white">
+              Login / Register Shop
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 className="text-sm font-semibold uppercase tracking-wide text-white">
+            Connect
+          </h3>
+          <div className="mt-3 flex flex-col gap-2 text-sm">
+            <a href="https://github.com/vansh-pundir7/rentzy" target="_blank" rel="noreferrer" className="hover:text-white">
+              GitHub
+            </a>
+            <a href="#linkedin" className="hover:text-white">
+              LinkedIn
+            </a>
+            <a href="#instagram" className="hover:text-white">
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-slate-800 py-4 text-center text-xs text-slate-400">
+        © 2026 Rentzy. All rights reserved.
+      </div>
+    </footer>
+  );
+}

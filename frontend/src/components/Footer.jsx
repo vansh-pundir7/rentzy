@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Footer() {
   return (
     <footer className="mt-16 border-t border-slate-200 bg-slate-900 text-slate-300">
@@ -15,18 +17,18 @@ export default function Footer() {
             Quick Links
           </h3>
           <div className="mt-3 flex flex-col gap-2 text-sm">
-            <a href="/" className="hover:text-white">
+            <Link to="/" className="hover:text-white">
               Home
-            </a>
-            <a href="/dashboard" className="hover:text-white">
+            </Link>
+            <Link to="/dashboard" className="hover:text-white">
               Shop Dashboard
-            </a>
-            <a href="/about" className="hover:text-white">
+            </Link>
+            <Link to="/about" className="hover:text-white">
               About
-            </a>
-            <a href="/login" className="hover:text-white">
+            </Link>
+            <Link to="/login" className="hover:text-white">
               Login / Register Shop
-            </a>
+            </Link>
           </div>
         </div>
 

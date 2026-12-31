@@ -1,6 +1,20 @@
+import { useState } from "react";
 import VehicleCard from "./VehicleCard.jsx";
 
-export default function Hero({ headline, highlight, description }) {
+export default function Hero({ headline, highlight, description, onSearch }) {
+  const [location, setLocation] = useState("");
+  const [vehicleType, setVehicleType] = useState("");
+
+  function handleSearch() {
+    onSearch({ location, vehicleType });
+  }
+
+  function handleReset() {
+    setLocation("");
+    setVehicleType("");
+    onSearch({ location: "", vehicleType: "" });
+  }
+
   return (
     <section className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
       <div>
@@ -24,6 +38,8 @@ export default function Hero({ headline, highlight, description }) {
             <input
               type="text"
               placeholder="e.g., Dehradun"
+              value={location}
+              onChange={(event) => setLocation(event.target.value)}
               className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-emerald-600 focus:outline-none"
             />
           </div>
@@ -33,7 +49,8 @@ export default function Hero({ headline, highlight, description }) {
               Vehicle Type
             </label>
             <select
-              defaultValue=""
+              value={vehicleType}
+              onChange={(event) => setVehicleType(event.target.value)}
               className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-emerald-600 focus:outline-none"
             >
               <option value="" disabled>
@@ -45,12 +62,20 @@ export default function Hero({ headline, highlight, description }) {
             </select>
           </div>
 
-          <div className="flex items-end">
+          <div className="flex items-end gap-2">
             <button
               type="button"
+              onClick={handleSearch}
               className="w-full rounded-lg bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800"
             >
               Search Vehicles
+            </button>
+            <button
+              type="button"
+              onClick={handleReset}
+              className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+            >
+              Reset
             </button>
           </div>
         </div>
